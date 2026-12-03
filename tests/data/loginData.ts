@@ -7,14 +7,14 @@ export const wrongPasswordUser = {
 
 export const unknownEmailUser = {
   email: 'nobody@techmart.com',
-  password: 'demo123',
+  password: validUser.password,
 };
 
 export const messages = {
   invalidCredentials: 'Invalid credentials',
   loginToast: 'Login successful! Redirecting...',
   logoutToast: 'Logged out successfully',
-  greeting: 'Hi, Demo User',
+  greeting: `Hi, ${validUser.name}`,
 };
 
 export const routes = {

@@ -4,10 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "playwright test --project=chromium",
+    "test": "playwright test",
     "test:firefox": "playwright test --project=firefox",
     "test:webkit": "playwright test --project=webkit",
-    "test:all": "playwright test"
+    "test:all": "playwright test --project=chromium --project=firefox --project=webkit"
   },
   "keywords": [],
   "type": "commonjs",
